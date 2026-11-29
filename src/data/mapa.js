@@ -2,8 +2,13 @@
 // Coordenades en % respecte a l'imatge del mapa (0,0 = dalt a l'esquerra).
 // Verificades visualment superposant una quadrícula del 5% sobre la imatge.
 
+// BASE_URL = '/' en local i '/mapacomunitat/' en GitHub Pages.
+// Sense este prefix les imatges donen 404 en el desplegament.
+const B = import.meta.env.BASE_URL
+
 export const IMG = {
-  src: '/mapa-fisic.jpg',
+  src: `${B}mapa-fisic.jpg`,
+  tapat: `${B}mapa-tapado.jpg`,
   w: 768,
   h: 929,
 }
