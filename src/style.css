@@ -1,7 +1,12 @@
 @import 'tailwindcss';
+@import './assets/fonts/fonts.css';
 
 @theme {
-  --font-display: 'Baloo 2', 'Comic Sans MS', system-ui, sans-serif;
+  --font-display: 'Cabinet Grotesk', 'Trebuchet MS', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --color-marca: #0f766e;
+  --color-marca-fosc: #115e59;
+  --color-terra: #9a3412;
 }
 
 html,
@@ -12,10 +17,41 @@ body,
 
 body {
   margin: 0;
-  font-family: var(--font-display);
-  background: #0c4a6e;
+  font-family: var(--font-body);
+  background: #f8fafc;
+  color: #0f172a;
   overscroll-behavior: none;
   -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Anell de focus visible (accessibilitat) */
+:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Respecta la preferència de moviment reduït */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* --- Mapa --- */
